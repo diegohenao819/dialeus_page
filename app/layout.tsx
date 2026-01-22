@@ -1,9 +1,7 @@
+import Navbar from "@/components/layout/navbar";
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/layout/navbar";
-
-
 
 // 2. La configuras
 const roboto = Roboto({
@@ -11,7 +9,6 @@ const roboto = Roboto({
   weight: ["400", "700"],
   variable: "--font-roboto", // <--- Este nombre es clave
 });
-
 
 export const metadata: Metadata = {
   title: "Dialeus",
@@ -25,13 +22,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        
-        className={`${roboto.variable} antialiased`}
-      >
-        <Navbar>
+      <body className={`${roboto.variable} antialiased`}>
+        <Navbar />
         {children}
-        </Navbar>
       </body>
     </html>
   );

@@ -1,7 +1,12 @@
+import Divider from "@/components/layout/divider";
+import Hero from "@/components/layout/hero";
+
+
 export default function Home() {
   return (
    <div>
-    <h1>hola rwrwet terert err</h1>
+    <Hero />
+    <Divider />
     </div>
   );
 }
