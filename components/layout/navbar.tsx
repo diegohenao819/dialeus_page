@@ -7,6 +7,7 @@ import {
 } from "@icons-pack/react-simple-icons";
 import { Menu, XIcon } from "lucide-react"; // Importa un icono de hamburguesa
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 const Navbar = () => {
@@ -16,28 +17,34 @@ const Navbar = () => {
     <nav className="w-full h-16 bg-gray-900 text-white flex items-center justify-between px-6 md:px-10 border-b border-white/10 sticky top-0 z-50 ">
       {/* 1. Logo (Siempre visible) */}
       <div className="flex items-center gap-4 md:min-w-50">
-        <Image
-          src="/avatar.png"
-          alt="Dialeus Logo"
-          width={28}
-          height={28}
-          className="rounded-full"
-        />
-        <h1 className="text-sm font-black tracking-[0.2em] uppercase">
-          DIALEUS
-        </h1>
+        <Link href="/">
+          <Image
+            src="/avatar.png"
+            alt="Dialeus Logo"
+            width={28}
+            height={28}
+            className="rounded-full hover:opacity-80 transition"
+          />
+        </Link>
+        <Link href="/" className="hover:opacity-80 transition">
+          <h1 className="text-sm font-black tracking-[0.2em] uppercase">
+            DIALEUS
+          </h1>
+        </Link>
       </div>
 
       {/* 2. Centro (OCULTO EN MÓVIL) */}
       {/* 'hidden' lo esconde, 'md:flex' lo muestra en tablets/laptops */}
       <div className="hidden md:flex flex-1 justify-center">
         <ul className="flex items-center gap-10 text-[11px] font-bold uppercase tracking-widest text-gray-400">
-          <li className="hover:text-white cursor-pointer transition">Musica</li>
           <li className="hover:text-white cursor-pointer transition">
-            Sobre mi
+            <Link href="/">Musica</Link>
           </li>
           <li className="hover:text-white cursor-pointer transition">
-            Contacto
+            <Link href="/sobre-mi">Sobre mi</Link>
+          </li>
+          <li className="hover:text-white cursor-pointer transition">
+            <Link href="/contacto">Contacto</Link>
           </li>
         </ul>
       </div>
@@ -83,12 +90,14 @@ const Navbar = () => {
 `}
       >
         <ul className="w-full flex flex-col items-center gap-6 py-4 text-xs font-bold uppercase tracking-widest text-gray-400">
-          <li className="hover:text-white cursor-pointer transition">Musica</li>
           <li className="hover:text-white cursor-pointer transition">
-            Sobre mi
+            <Link href="/">Musica</Link>
           </li>
           <li className="hover:text-white cursor-pointer transition">
-            Contacto
+            <Link href="/sobre-mi">Sobre mi</Link>
+          </li>
+          <li className="hover:text-white cursor-pointer transition">
+            <Link href="/contacto">Contacto</Link>
           </li>
         </ul>
         <div className="w-full flex items-center justify-center gap-6 pb-4">
