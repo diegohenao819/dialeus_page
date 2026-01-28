@@ -1,5 +1,3 @@
-"use client";
-
 import Divider from "@/components/layout/divider";
 import { Button } from "@/components/ui/button";
 import {
@@ -7,7 +5,23 @@ import {
   SiSpotify,
   SiYoutube,
 } from "@icons-pack/react-simple-icons";
+import { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Sobre Mí",
+  description:
+    "Conoce a Dialeus, su historia, inspiración y proceso creativo. Un artista musical apasionado por contar historias a través de la música que conecta con el corazón.",
+  openGraph: {
+    title: "Sobre Dialeus | Conoce al Artista",
+    description:
+      "Descubre la historia detrás de la música de Dialeus. Su inspiración, valores y proceso creativo.",
+    url: "/sobre-mi",
+  },
+  alternates: {
+    canonical: "/sobre-mi",
+  },
+};
 
 const SobreMi = () => {
   return (

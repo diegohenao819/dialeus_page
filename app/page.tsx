@@ -1,9 +1,22 @@
-
-
 import Card from "@/components/layout/card";
 import Divider from "@/components/layout/divider";
 import Hero from "@/components/layout/hero";
+import { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Inicio | Dialeus - Artista Musical Oficial",
+  description:
+    "Bienvenido a la página oficial de Dialeus. Escucha sus éxitos como Escápate Conmigo, Devórame Despacio, Tus Ojos Traen Certeza y más canciones que tocan el alma.",
+  openGraph: {
+    title: "Dialeus | Artista Musical Oficial",
+    description:
+      "Descubre la música de Dialeus. Canciones que conectan con tu alma, letras que cuentan historias de amor y pasión.",
+    url: "/",
+  },
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (
@@ -39,8 +52,6 @@ export default function Home() {
         title="Universos Paralelos"
         description="Una canción que explora la conexión entre dos almas destinadas a encontrarse."
       />
-
-
     </div>
   );
 }
