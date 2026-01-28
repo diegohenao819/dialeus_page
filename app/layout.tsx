@@ -11,7 +11,8 @@ const roboto = Roboto({
 });
 
 // URL base del sitio (cambiar en producción)
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dialeus.com";
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://dialeus-fan-page.vercel.app/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -30,10 +31,29 @@ export const metadata: Metadata = {
     "Devórame Despacio",
     "Tus Ojos Traen Certeza",
     "Arde en Calma",
+    "No Escondas Tu Infierno",
+    "Te pido Perdón",
+    "Ya te olvidé",
     "Universos Paralelos",
     "música romántica",
     "canciones de amor",
     "música en español",
+    "Dialeus fan page",
+    "cantautor colombiano",
+    "música Pereira",
+    "pop alternativo",
+    "letras de canciones",
+    "álbumes de Dialeus",
+    "conciertos de Dialeus",
+    "nueva música Dialeus",
+    "videos musicales Dialeus",
+    "Dialeus Spotify",
+    "Dialeus YouTube",
+    "Dialeus Instagram",
+    "Dialeus Facebook",
+    "Pereira",
+    "Colombia",
+    "Artista independiente colombiano",
   ],
   authors: [{ name: "Dialeus" }],
   creator: "Dialeus",
@@ -51,7 +71,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "es_ES",
+    locale: "es_LA",
     url: siteUrl,
     siteName: "Dialeus - Artista Musical",
     title: "Dialeus | Artista Musical Oficial",
@@ -95,6 +115,8 @@ export default function RootLayout({
     image: `${siteUrl}/dialeus.png`,
     genre: ["Música Latina", "Pop", "Romántico"],
     sameAs: [
+      "https://open.spotify.com/artist/3PW0QhzQ0KYsWvUsKertAf",
+      "https://music.youtube.com/channel/UCVGT0UzwygxBOqQuDXX-HXA",
       "https://www.youtube.com/@dialeus",
       "https://open.spotify.com/artist/dialeus",
       "https://www.facebook.com/dialeus",
