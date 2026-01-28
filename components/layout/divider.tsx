@@ -1,6 +1,6 @@
 const Divider = () => {
   return (
-    <div className="w-full bg-gray-950 py-16 px-6">
+    <section className="w-full bg-gray-950 py-16 px-6">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end gap-10">
         {/* 1. IZQUIERDA: Estilo "Block" idéntico a la imagen */}
         <div className="shrink-0 leading-none">
@@ -22,7 +22,7 @@ const Divider = () => {
           con la historia.
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

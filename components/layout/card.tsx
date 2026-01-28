@@ -12,7 +12,7 @@ interface CardProps {
 
 const Card = ({ videoId, title, description }: CardProps) => {
   return (
-    <div className="flex flex-col md:flex-row w-full max-w-5xl mx-auto bg-blue-950 mt-4 border border-gray-700 rounded-lg overflow-hidden shadow-xl hover:border-blue-500 transition-all">
+    <article className="flex flex-col md:flex-row w-full max-w-5xl mx-auto bg-blue-950 mt-4 border border-gray-700 rounded-lg overflow-hidden shadow-xl hover:border-blue-500 transition-all">
       {/* Left section: Video Wrapper */}
       {/* w-full md:w-1/2 splits space evenly on desktop */}
       <div className="w-full md:w-1/2 relative">
@@ -25,7 +25,7 @@ const Card = ({ videoId, title, description }: CardProps) => {
                 ? `https://www.youtube.com/embed/${videoId}`
                 : "https://www.youtube.com/embed/dQw4w9WgXcQ"
             }
-            title="YouTube video player"
+            title={title ? `Video musical: ${title}` : "Video musical de Dialeus"}
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
@@ -41,9 +41,9 @@ const Card = ({ videoId, title, description }: CardProps) => {
         <h3 className="text-blue-400 text-sm font-semibold mb-2 uppercase tracking-wide">
           Single Release
         </h3>
-        <h1 className="text-white text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter mb-4">
+        <h2 className="text-white text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter mb-4">
           {title || "Dialeus"}
-        </h1>
+        </h2>
         <p className="text-gray-300 text-sm md:text-base leading-relaxed mb-6">
           {description || "Una canción de amor que no se olvida."}
         </p>
@@ -80,7 +80,7 @@ const Card = ({ videoId, title, description }: CardProps) => {
           </Button>
         </div>
       </div>
-    </div>
+    </article>
   );
 };
 

@@ -1,6 +1,6 @@
+import { Button } from "@/components/ui/button";
 import { Music } from "lucide-react";
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
 
 const Hero = () => {
   return (
@@ -8,7 +8,7 @@ const Hero = () => {
       <div className=" w-full  z-0 absolute inset-0 ">
         <Image
           src="/diego_avatar_scaled.png"
-          alt="Hero Image"
+          alt="Retrato artístico de Dialeus"
 
           fill
           className="object-cover object-center brightness-50"
